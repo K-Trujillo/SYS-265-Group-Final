@@ -11,3 +11,7 @@ How to use this repo:
 - Communicate if something is urgent or a deliverable date needs to be pushed back from the original plan
 - Keep everything organized in named directories
 - Configs should be labeled accordingly to both the VM it was from AND the date in which the changes were backed up
+
+Example of organization:
+
+dhcp |-> dhcp1 |-> [CONFIG]_[DAY-MONTH].yaml
